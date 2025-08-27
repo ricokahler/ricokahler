@@ -2,22 +2,18 @@ Donate to the [ACLU](https://action.aclu.org/give/now) | [Shutdown ICE](https://
 
 ---
 
-# Hi there 👋😄,
+# Hi, I'm Rico Kahler 👋
 
-My name is Rico Kahler (he/him) and I build consumer-facing websites and apps as well as developer-facing tools.
+I'm a Software Engineer specializing in Developer Experience (DX) and Platform Tooling. I build foundational tools and systems for the modern web, with a passion for untangling complex, low-level engineering problems and architecting elegant, large-scale systems with a deep focus on performance and computational efficiency.
 
-I care deeply about UX, DX, performance, a11y, and SEO. I specialize in the tooling + React space and also work with serverless architectures and infrastructures using platforms like Vercel and frameworks like Serverless.
-
-Most of my open source these days revolves around [Next.js](https://nextjs.org/) and [Sanity](https://www.sanity.io/).
-            
-Checkout my projects 👇 or [say hi](mailto:hello@rico.codes) if you feel like it.
+---
 
 ### 💛 JavaScript
 
 - [`color2k`](https://color2k.com) — small color manipulation lib (2.9kB)
 - [`babel-plugin-tsconfig-paths-module-resolver`](https://github.com/ricokahler/babel-plugin-tsconfig-paths-module-resolver) — Use tsconfig [paths](https://www.typescriptlang.org/docs/handbook/module-resolution.html#path-mapping) in any project that supports custom babel configs.
 - [`@ricokahler/pool`](https://github.com/ricokahler/pool) — like `Promise.all` but you can limit the concurrency
-- [`@ricokahler/lazy`](https://github.com/ricokahler/lazy) — A small (~600B gzip), useful set of methods for lazy iteration of iterables
+- [`@ricokahler/lazy`](https://github.com/ricokahler/lazy) — A small (~900B gzip), useful set of methods for lazy and async iteration of iterables
 - [`oauth2-popup-flow`](https://github.com/ricokahler/oauth2-popup-flow) — OAuth2 implict grant lib
 
 ### ✔️ Next.js
@@ -28,17 +24,17 @@ Checkout my projects 👇 or [say hi](mailto:hello@rico.codes) if you feel like 
 
 ### 🌶 Sanity
 
+As a former Senior Software Engineer at Sanity, I architected and led the development of the **Sanity App SDK** and authored numerous performance-critical libraries for the ecosystem, including some of the tools below.
+
+- [`Sanity App SDK`](https://github.com/sanity-io/sdk) — A foundational toolkit for building real-time, multiplayer content apps
+- [`@sanity/json-match`](https://github.com/sanity-io/sdk) — A lazy JSON query engine
+- [`@sanity/worker-channels`](https://github.com/sanity-io/worker-channels) — Type-safe, structured communication between worker threads and parent processes via TypeScript meta-programming.
+- [`@sanity/diff-patch`](https://github.com/sanity-io/diff-patch) — Generate conflict-resistant Sanity patch mutations by comparing two documents or values.
 - [`sanity-codegen`](https://github.com/ricokahler/sanity-codegen) — Generate TypeScript types from your Sanity.io schemas
-- [`sanity-super-pane`](https://github.com/ricokahler/sanity-super-pane) — The Sanity Desk Tool pane with Super Powers
-- [`jsonmatch-patch`](https://github.com/ricokahler/jsonmatch-patch) — A collection of patch utils that utilize [JSONMatch](https://www.sanity.io/docs/json-match)
 
 ### 💻 Apps
 
 - [`longtweet.io`](https://longtweet.io/3hiz8afxa) — Jamstack TwitLonger alternative
-- [`heic.app`](https://github.com/ricokahler/heic.app) — a heic image converter that lives 100% in the browser
-- [`simplepoll.org`](https://simplepoll.org/) — simple polls with real-time results
-- [`wordlepdf.com`](https://wordlepdf.com) — play Wordle but using PDFs
-- [`hexagonpfp.org`](https://hexagonpfp.org) — because hexagons are a basic human right
 
 ### ⚛️ React
 
