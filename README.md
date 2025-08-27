@@ -24,8 +24,6 @@ I'm a Software Engineer specializing in Developer Experience (DX) and Platform T
 
 ### 🌶 Sanity
 
-As a former Senior Software Engineer at Sanity, I architected and led the development of the **Sanity App SDK** and authored numerous performance-critical libraries for the ecosystem, including some of the tools below.
-
 - [`Sanity App SDK`](https://github.com/sanity-io/sdk) — A foundational toolkit for building real-time, multiplayer content apps
 - [`@sanity/json-match`](https://github.com/sanity-io/sdk) — A lazy JSON query engine
 - [`@sanity/worker-channels`](https://github.com/sanity-io/worker-channels) — Type-safe, structured communication between worker threads and parent processes via TypeScript meta-programming.
